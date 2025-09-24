@@ -1,0 +1,5 @@
+# InfluxDB Cloud Configuration
+INFLUX_HOST=https://us-east-1-1.aws.cloud2.influxdata.com
+INFLUX_ORG=your-org-name
+INFLUX_BUCKET=your-bucket-name
+INFLUX_TOKEN=your-api-token
